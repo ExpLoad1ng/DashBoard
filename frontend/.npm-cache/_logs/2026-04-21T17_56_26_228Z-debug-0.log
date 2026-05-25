@@ -1,0 +1,1030 @@
+0 verbose cli E:\node.js\node.exe E:\node.js\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.2.3
+2 info using node@v18.19.0
+3 timing npm:load:whichnode Completed in 2ms
+4 timing config:load:defaults Completed in 2ms
+5 timing config:load:file:E:\node.js\node_modules\npm\npmrc Completed in 2ms
+6 timing config:load:builtin Completed in 2ms
+7 timing config:load:cli Completed in 2ms
+8 timing config:load:env Completed in 1ms
+9 timing config:load:file:D:\DashBoard\frontend\.npmrc Completed in 1ms
+10 timing config:load:project Completed in 2ms
+11 timing config:load:file:C:\Users\xutao\.npmrc Completed in 1ms
+12 timing config:load:user Completed in 1ms
+13 timing config:load:file:E:\node.js\node_global\etc\npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 13ms
+17 timing npm:load:configload Completed in 14ms
+18 timing config:load:flatten Completed in 2ms
+19 timing npm:load:mkdirpcache Completed in 1ms
+20 timing npm:load:mkdirplogs Completed in 2ms
+21 verbose title npm install
+22 verbose argv "install" "--cache" ".npm-cache"
+23 timing npm:load:setTitle Completed in 1ms
+24 timing npm:load:display Completed in 1ms
+25 verbose logfile logs-max:10 dir:D:\DashBoard\frontend\.npm-cache\_logs\2026-04-21T17_56_26_228Z-
+26 verbose logfile D:\DashBoard\frontend\.npm-cache\_logs\2026-04-21T17_56_26_228Z-debug-0.log
+27 timing npm:load:logFile Completed in 8ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 68ms
+31 timing arborist:ctor Completed in 0ms
+32 silly logfile done cleaning log files
+33 timing arborist:ctor Completed in 0ms
+34 timing idealTree:init Completed in 37ms
+35 timing idealTree:userRequests Completed in 0ms
+36 silly idealTree buildDeps
+37 silly fetch manifest @stomp/stompjs@^7.2.0
+38 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@stomp%2fstompjs 96ms (cache miss)
+39 silly fetch manifest echarts@^5.5.1
+40 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/echarts 374ms (cache miss)
+41 silly fetch manifest sockjs-client@^1.6.1
+42 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/sockjs-client 778ms (cache miss)
+43 silly fetch manifest vue@^3.5.13
+44 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/vue 506ms (cache miss)
+45 silly fetch manifest typescript@*
+46 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/npm 2866ms (cache miss)
+47 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/typescript 1619ms (cache miss)
+48 silly fetch manifest @vitejs/plugin-vue@^5.2.3
+49 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vitejs%2fplugin-vue 374ms (cache miss)
+50 silly fetch manifest vite@^5.4.11
+51 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/vite 3249ms (cache miss)
+52 silly fetch manifest @types/node@^18.0.0 || >=20.0.0
+53 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@types%2fnode 1279ms (cache miss)
+54 silly fetch manifest less@*
+55 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/less 214ms (cache miss)
+56 silly fetch manifest lightningcss@^1.21.0
+57 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/lightningcss 193ms (cache miss)
+58 silly fetch manifest sass@*
+59 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/sass 374ms (cache miss)
+60 silly fetch manifest sass-embedded@*
+61 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/sass-embedded 400ms (cache miss)
+62 silly fetch manifest stylus@*
+63 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/stylus 369ms (cache miss)
+64 silly fetch manifest sugarss@*
+65 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/sugarss 347ms (cache miss)
+66 silly fetch manifest postcss@^8.3.3
+67 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/postcss 401ms (cache miss)
+68 silly fetch manifest terser@^5.4.0
+69 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/terser 228ms (cache miss)
+70 silly placeDep ROOT @stomp/stompjs@7.3.0 OK for: campus-energy-screen@1.0.0 want: ^7.2.0
+71 silly placeDep ROOT @vitejs/plugin-vue@5.2.4 OK for: campus-energy-screen@1.0.0 want: ^5.2.3
+72 silly placeDep ROOT vue@3.5.32 OK for: @vitejs/plugin-vue@5.2.4 want: ^3.2.25
+73 silly placeDep ROOT vite@5.4.21 OK for: @vitejs/plugin-vue@5.2.4 want: ^5.0.0 || ^6.0.0
+74 silly fetch manifest rollup@^4.20.0
+75 silly fetch manifest esbuild@^0.21.3
+76 silly fetch manifest postcss@^8.4.43
+77 silly fetch manifest fsevents@~2.3.3
+78 silly fetch manifest @vue/shared@3.5.32
+79 silly fetch manifest @vue/runtime-dom@3.5.32
+80 silly fetch manifest @vue/compiler-dom@3.5.32
+81 silly fetch manifest @vue/compiler-sfc@3.5.32
+82 silly fetch manifest @vue/server-renderer@3.5.32
+83 silly placeDep ROOT echarts@5.6.0 OK for: campus-energy-screen@1.0.0 want: ^5.5.1
+84 silly fetch manifest tslib@2.3.0
+85 silly fetch manifest zrender@5.6.1
+86 silly placeDep ROOT sockjs-client@1.6.1 OK for: campus-energy-screen@1.0.0 want: ^1.6.1
+87 silly fetch manifest debug@^3.2.7
+88 silly fetch manifest eventsource@^2.0.2
+89 silly fetch manifest faye-websocket@^0.11.4
+90 silly fetch manifest inherits@^2.0.4
+91 silly fetch manifest url-parse@^1.5.10
+92 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/inherits 200ms (cache miss)
+93 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/eventsource 226ms (cache miss)
+94 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/tslib 238ms (cache miss)
+95 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/debug 256ms (cache miss)
+96 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue%2fcompiler-dom 350ms (cache miss)
+97 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue%2fcompiler-sfc 357ms (cache miss)
+98 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue%2fshared 387ms (cache miss)
+99 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/url-parse 418ms (cache miss)
+100 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/fsevents 455ms (cache miss)
+101 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/zrender 461ms (cache miss)
+102 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/esbuild 513ms (cache miss)
+103 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/faye-websocket 527ms (cache miss)
+104 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue%2fruntime-dom 650ms (cache miss)
+105 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue%2fserver-renderer 666ms (cache miss)
+106 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/rollup 1048ms (cache miss)
+107 timing idealTree:#root Completed in 12345ms
+108 timing idealTree:node_modules/@stomp/stompjs Completed in 0ms
+109 timing idealTree:node_modules/@vitejs/plugin-vue Completed in 0ms
+110 silly placeDep ROOT tslib@2.3.0 OK for: echarts@5.6.0 want: 2.3.0
+111 silly placeDep ROOT zrender@5.6.1 OK for: echarts@5.6.0 want: 5.6.1
+112 timing idealTree:node_modules/echarts Completed in 3ms
+113 silly placeDep ROOT debug@3.2.7 OK for: sockjs-client@1.6.1 want: ^3.2.7
+114 silly fetch manifest ms@^2.1.1
+115 silly placeDep ROOT eventsource@2.0.2 OK for: sockjs-client@1.6.1 want: ^2.0.2
+116 silly placeDep ROOT faye-websocket@0.11.4 OK for: sockjs-client@1.6.1 want: ^0.11.4
+117 silly fetch manifest websocket-driver@>=0.5.1
+118 silly placeDep ROOT inherits@2.0.4 OK for: sockjs-client@1.6.1 want: ^2.0.4
+119 silly placeDep ROOT url-parse@1.5.10 OK for: sockjs-client@1.6.1 want: ^1.5.10
+120 silly fetch manifest querystringify@^2.1.1
+121 silly fetch manifest requires-port@^1.0.0
+122 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/ms 196ms (cache miss)
+123 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/requires-port 267ms (cache miss)
+124 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/querystringify 296ms (cache miss)
+125 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/websocket-driver 420ms (cache miss)
+126 timing idealTree:node_modules/sockjs-client Completed in 427ms
+127 silly placeDep ROOT ms@2.1.3 OK for: debug@3.2.7 want: ^2.1.1
+128 timing idealTree:node_modules/debug Completed in 1ms
+129 timing idealTree:node_modules/eventsource Completed in 0ms
+130 silly placeDep ROOT websocket-driver@0.7.4 OK for: faye-websocket@0.11.4 want: >=0.5.1
+131 silly fetch manifest http-parser-js@>=0.5.1
+132 silly fetch manifest safe-buffer@>=5.1.0
+133 silly fetch manifest websocket-extensions@>=0.1.1
+134 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/safe-buffer 168ms (cache miss)
+135 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/websocket-extensions 374ms (cache miss)
+136 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/http-parser-js 439ms (cache miss)
+137 timing idealTree:node_modules/faye-websocket Completed in 442ms
+138 timing idealTree:node_modules/inherits Completed in 0ms
+139 timing idealTree:node_modules/ms Completed in 0ms
+140 timing idealTree:node_modules/tslib Completed in 0ms
+141 silly placeDep ROOT querystringify@2.2.0 OK for: url-parse@1.5.10 want: ^2.1.1
+142 silly placeDep ROOT requires-port@1.0.0 OK for: url-parse@1.5.10 want: ^1.0.0
+143 timing idealTree:node_modules/url-parse Completed in 2ms
+144 timing idealTree:node_modules/querystringify Completed in 0ms
+145 timing idealTree:node_modules/requires-port Completed in 0ms
+146 silly placeDep ROOT esbuild@0.21.5 OK for: vite@5.4.21 want: ^0.21.3
+147 silly fetch manifest @esbuild/aix-ppc64@0.21.5
+148 silly fetch manifest @esbuild/linux-arm@0.21.5
+149 silly fetch manifest @esbuild/linux-x64@0.21.5
+150 silly fetch manifest @esbuild/sunos-x64@0.21.5
+151 silly fetch manifest @esbuild/win32-x64@0.21.5
+152 silly fetch manifest @esbuild/darwin-x64@0.21.5
+153 silly fetch manifest @esbuild/linux-ia32@0.21.5
+154 silly fetch manifest @esbuild/netbsd-x64@0.21.5
+155 silly fetch manifest @esbuild/win32-ia32@0.21.5
+156 silly fetch manifest @esbuild/android-arm@0.21.5
+157 silly fetch manifest @esbuild/android-x64@0.21.5
+158 silly fetch manifest @esbuild/freebsd-x64@0.21.5
+159 silly fetch manifest @esbuild/linux-arm64@0.21.5
+160 silly fetch manifest @esbuild/linux-ppc64@0.21.5
+161 silly fetch manifest @esbuild/linux-s390x@0.21.5
+162 silly fetch manifest @esbuild/openbsd-x64@0.21.5
+163 silly fetch manifest @esbuild/win32-arm64@0.21.5
+164 silly fetch manifest @esbuild/darwin-arm64@0.21.5
+165 silly fetch manifest @esbuild/android-arm64@0.21.5
+166 silly fetch manifest @esbuild/freebsd-arm64@0.21.5
+167 silly fetch manifest @esbuild/linux-loong64@0.21.5
+168 silly fetch manifest @esbuild/linux-riscv64@0.21.5
+169 silly fetch manifest @esbuild/linux-mips64el@0.21.5
+170 silly placeDep ROOT fsevents@2.3.3 OK for: vite@5.4.21 want: ~2.3.3
+171 silly placeDep ROOT postcss@8.5.10 OK for: vite@5.4.21 want: ^8.4.43
+172 silly fetch manifest nanoid@^3.3.11
+173 silly fetch manifest picocolors@^1.1.1
+174 silly fetch manifest source-map-js@^1.2.1
+175 silly placeDep ROOT rollup@4.60.2 OK for: vite@5.4.21 want: ^4.20.0
+176 silly fetch manifest @types/estree@1.0.8
+177 silly fetch manifest @rollup/rollup-darwin-arm64@4.60.2
+178 silly fetch manifest @rollup/rollup-android-arm64@4.60.2
+179 silly fetch manifest @rollup/rollup-win32-arm64-msvc@4.60.2
+180 silly fetch manifest @rollup/rollup-freebsd-arm64@4.60.2
+181 silly fetch manifest @rollup/rollup-linux-arm64-gnu@4.60.2
+182 silly fetch manifest @rollup/rollup-linux-arm64-musl@4.60.2
+183 silly fetch manifest @rollup/rollup-android-arm-eabi@4.60.2
+184 silly fetch manifest @rollup/rollup-linux-arm-gnueabihf@4.60.2
+185 silly fetch manifest @rollup/rollup-linux-arm-musleabihf@4.60.2
+186 silly fetch manifest @rollup/rollup-win32-ia32-msvc@4.60.2
+187 silly fetch manifest @rollup/rollup-linux-loong64-gnu@4.60.2
+188 silly fetch manifest @rollup/rollup-linux-loong64-musl@4.60.2
+189 silly fetch manifest @rollup/rollup-linux-riscv64-gnu@4.60.2
+190 silly fetch manifest @rollup/rollup-linux-riscv64-musl@4.60.2
+191 silly fetch manifest @rollup/rollup-linux-ppc64-gnu@4.60.2
+192 silly fetch manifest @rollup/rollup-linux-ppc64-musl@4.60.2
+193 silly fetch manifest @rollup/rollup-linux-s390x-gnu@4.60.2
+194 silly fetch manifest @rollup/rollup-darwin-x64@4.60.2
+195 silly fetch manifest @rollup/rollup-win32-x64-gnu@4.60.2
+196 silly fetch manifest @rollup/rollup-win32-x64-msvc@4.60.2
+197 silly fetch manifest @rollup/rollup-freebsd-x64@4.60.2
+198 silly fetch manifest @rollup/rollup-linux-x64-gnu@4.60.2
+199 silly fetch manifest @rollup/rollup-linux-x64-musl@4.60.2
+200 silly fetch manifest @rollup/rollup-openbsd-x64@4.60.2
+201 silly fetch manifest @rollup/rollup-openharmony-arm64@4.60.2
+202 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fdarwin-arm64 396ms (cache miss)
+203 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2flinux-x64 417ms (cache miss)
+204 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fsunos-x64 440ms (cache miss)
+205 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2flinux-arm 443ms (cache miss)
+206 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fwin32-ia32 449ms (cache miss)
+207 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fandroid-x64 479ms (cache miss)
+208 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2flinux-s390x 478ms (cache miss)
+209 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fwin32-x64 487ms (cache miss)
+210 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2flinux-ppc64 483ms (cache miss)
+211 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2flinux-ia32 489ms (cache miss)
+212 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fdarwin-x64 490ms (cache miss)
+213 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fnetbsd-x64 491ms (cache miss)
+214 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2ffreebsd-x64 492ms (cache miss)
+215 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fandroid-arm 495ms (cache miss)
+216 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2faix-ppc64 508ms (cache miss)
+217 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/picocolors 590ms (cache miss)
+218 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fwin32-arm64 724ms (cache miss)
+219 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/source-map-js 733ms (cache miss)
+220 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2flinux-arm64 787ms (cache miss)
+221 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fandroid-arm64 794ms (cache miss)
+222 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2flinux-riscv64 795ms (cache miss)
+223 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@types%2festree 794ms (cache miss)
+224 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2fopenbsd-x64 814ms (cache miss)
+225 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/nanoid 813ms (cache miss)
+226 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2ffreebsd-arm64 829ms (cache miss)
+227 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2flinux-mips64el 833ms (cache miss)
+228 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild%2flinux-loong64 841ms (cache miss)
+229 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-win32-arm64-msvc 845ms (cache miss)
+230 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-darwin-arm64 899ms (cache miss)
+231 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-freebsd-arm64 947ms (cache miss)
+232 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-android-arm64 988ms (cache miss)
+233 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm64-gnu 1109ms (cache miss)
+234 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm64-musl 1130ms (cache miss)
+235 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-android-arm-eabi 1146ms (cache miss)
+236 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-ppc64-gnu 1152ms (cache miss)
+237 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm-gnueabihf 1158ms (cache miss)
+238 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-riscv64-musl 1166ms (cache miss)
+239 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-riscv64-gnu 1180ms (cache miss)
+240 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-win32-ia32-msvc 1184ms (cache miss)
+241 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm-musleabihf 1191ms (cache miss)
+242 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-loong64-musl 1193ms (cache miss)
+243 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-s390x-gnu 1196ms (cache miss)
+244 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-loong64-gnu 1215ms (cache miss)
+245 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-ppc64-musl 1254ms (cache miss)
+246 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-darwin-x64 1255ms (cache miss)
+247 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-win32-x64-gnu 1333ms (cache miss)
+248 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-openbsd-x64 1411ms (cache miss)
+249 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-freebsd-x64 1450ms (cache miss)
+250 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-win32-x64-msvc 1464ms (cache miss)
+251 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-x64-gnu 1472ms (cache miss)
+252 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-openharmony-arm64 1490ms (cache miss)
+253 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup%2frollup-linux-x64-musl 1505ms (cache miss)
+254 timing idealTree:node_modules/vite Completed in 1543ms
+255 silly placeDep ROOT @esbuild/aix-ppc64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+256 silly placeDep ROOT @esbuild/android-arm@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+257 silly placeDep ROOT @esbuild/android-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+258 silly placeDep ROOT @esbuild/android-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+259 silly placeDep ROOT @esbuild/darwin-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+260 silly placeDep ROOT @esbuild/darwin-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+261 silly placeDep ROOT @esbuild/freebsd-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+262 silly placeDep ROOT @esbuild/freebsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+263 silly placeDep ROOT @esbuild/linux-arm@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+264 silly placeDep ROOT @esbuild/linux-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+265 silly placeDep ROOT @esbuild/linux-ia32@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+266 silly placeDep ROOT @esbuild/linux-loong64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+267 silly placeDep ROOT @esbuild/linux-mips64el@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+268 silly placeDep ROOT @esbuild/linux-ppc64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+269 silly placeDep ROOT @esbuild/linux-riscv64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+270 silly placeDep ROOT @esbuild/linux-s390x@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+271 silly placeDep ROOT @esbuild/linux-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+272 silly placeDep ROOT @esbuild/netbsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+273 silly placeDep ROOT @esbuild/openbsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+274 silly placeDep ROOT @esbuild/sunos-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+275 silly placeDep ROOT @esbuild/win32-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+276 silly placeDep ROOT @esbuild/win32-ia32@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+277 silly placeDep ROOT @esbuild/win32-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+278 timing idealTree:node_modules/esbuild Completed in 21ms
+279 timing idealTree:node_modules/@esbuild/aix-ppc64 Completed in 0ms
+280 timing idealTree:node_modules/@esbuild/android-arm Completed in 0ms
+281 timing idealTree:node_modules/@esbuild/android-arm64 Completed in 0ms
+282 timing idealTree:node_modules/@esbuild/android-x64 Completed in 0ms
+283 timing idealTree:node_modules/@esbuild/darwin-arm64 Completed in 0ms
+284 timing idealTree:node_modules/@esbuild/darwin-x64 Completed in 0ms
+285 timing idealTree:node_modules/@esbuild/freebsd-arm64 Completed in 0ms
+286 timing idealTree:node_modules/@esbuild/freebsd-x64 Completed in 0ms
+287 timing idealTree:node_modules/@esbuild/linux-arm Completed in 0ms
+288 timing idealTree:node_modules/@esbuild/linux-arm64 Completed in 0ms
+289 timing idealTree:node_modules/@esbuild/linux-ia32 Completed in 0ms
+290 timing idealTree:node_modules/@esbuild/linux-loong64 Completed in 0ms
+291 timing idealTree:node_modules/@esbuild/linux-mips64el Completed in 0ms
+292 timing idealTree:node_modules/@esbuild/linux-ppc64 Completed in 0ms
+293 timing idealTree:node_modules/@esbuild/linux-riscv64 Completed in 0ms
+294 timing idealTree:node_modules/@esbuild/linux-s390x Completed in 0ms
+295 timing idealTree:node_modules/@esbuild/linux-x64 Completed in 0ms
+296 timing idealTree:node_modules/@esbuild/netbsd-x64 Completed in 0ms
+297 timing idealTree:node_modules/@esbuild/openbsd-x64 Completed in 0ms
+298 timing idealTree:node_modules/@esbuild/sunos-x64 Completed in 0ms
+299 timing idealTree:node_modules/@esbuild/win32-arm64 Completed in 0ms
+300 timing idealTree:node_modules/@esbuild/win32-ia32 Completed in 0ms
+301 timing idealTree:node_modules/@esbuild/win32-x64 Completed in 0ms
+302 timing idealTree:node_modules/fsevents Completed in 0ms
+303 silly placeDep ROOT nanoid@3.3.11 OK for: postcss@8.5.10 want: ^3.3.11
+304 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.5.10 want: ^1.1.1
+305 silly placeDep ROOT source-map-js@1.2.1 OK for: postcss@8.5.10 want: ^1.2.1
+306 timing idealTree:node_modules/postcss Completed in 2ms
+307 timing idealTree:node_modules/nanoid Completed in 0ms
+308 timing idealTree:node_modules/picocolors Completed in 0ms
+309 silly placeDep ROOT @rollup/rollup-android-arm-eabi@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+310 silly placeDep ROOT @rollup/rollup-android-arm64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+311 silly placeDep ROOT @rollup/rollup-darwin-arm64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+312 silly placeDep ROOT @rollup/rollup-darwin-x64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+313 silly placeDep ROOT @rollup/rollup-freebsd-arm64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+314 silly placeDep ROOT @rollup/rollup-freebsd-x64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+315 silly placeDep ROOT @rollup/rollup-linux-arm-gnueabihf@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+316 silly placeDep ROOT @rollup/rollup-linux-arm-musleabihf@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+317 silly placeDep ROOT @rollup/rollup-linux-arm64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+318 silly placeDep ROOT @rollup/rollup-linux-arm64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+319 silly placeDep ROOT @rollup/rollup-linux-loong64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+320 silly placeDep ROOT @rollup/rollup-linux-loong64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+321 silly placeDep ROOT @rollup/rollup-linux-ppc64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+322 silly placeDep ROOT @rollup/rollup-linux-ppc64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+323 silly placeDep ROOT @rollup/rollup-linux-riscv64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+324 silly placeDep ROOT @rollup/rollup-linux-riscv64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+325 silly placeDep ROOT @rollup/rollup-linux-s390x-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+326 silly placeDep ROOT @rollup/rollup-linux-x64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+327 silly placeDep ROOT @rollup/rollup-linux-x64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+328 silly placeDep ROOT @rollup/rollup-openbsd-x64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+329 silly placeDep ROOT @rollup/rollup-openharmony-arm64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+330 silly placeDep ROOT @rollup/rollup-win32-arm64-msvc@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+331 silly placeDep ROOT @rollup/rollup-win32-ia32-msvc@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+332 silly placeDep ROOT @rollup/rollup-win32-x64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+333 silly placeDep ROOT @rollup/rollup-win32-x64-msvc@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+334 silly placeDep ROOT @types/estree@1.0.8 OK for: rollup@4.60.2 want: 1.0.8
+335 timing idealTree:node_modules/rollup Completed in 33ms
+336 timing idealTree:node_modules/@rollup/rollup-android-arm-eabi Completed in 0ms
+337 timing idealTree:node_modules/@rollup/rollup-android-arm64 Completed in 0ms
+338 timing idealTree:node_modules/@rollup/rollup-darwin-arm64 Completed in 0ms
+339 timing idealTree:node_modules/@rollup/rollup-darwin-x64 Completed in 0ms
+340 timing idealTree:node_modules/@rollup/rollup-freebsd-arm64 Completed in 0ms
+341 timing idealTree:node_modules/@rollup/rollup-freebsd-x64 Completed in 0ms
+342 timing idealTree:node_modules/@rollup/rollup-linux-arm-gnueabihf Completed in 0ms
+343 timing idealTree:node_modules/@rollup/rollup-linux-arm-musleabihf Completed in 0ms
+344 timing idealTree:node_modules/@rollup/rollup-linux-arm64-gnu Completed in 0ms
+345 timing idealTree:node_modules/@rollup/rollup-linux-arm64-musl Completed in 0ms
+346 timing idealTree:node_modules/@rollup/rollup-linux-loong64-gnu Completed in 0ms
+347 timing idealTree:node_modules/@rollup/rollup-linux-loong64-musl Completed in 0ms
+348 timing idealTree:node_modules/@rollup/rollup-linux-ppc64-gnu Completed in 0ms
+349 timing idealTree:node_modules/@rollup/rollup-linux-ppc64-musl Completed in 0ms
+350 timing idealTree:node_modules/@rollup/rollup-linux-riscv64-gnu Completed in 0ms
+351 timing idealTree:node_modules/@rollup/rollup-linux-riscv64-musl Completed in 0ms
+352 timing idealTree:node_modules/@rollup/rollup-linux-s390x-gnu Completed in 0ms
+353 timing idealTree:node_modules/@rollup/rollup-linux-x64-gnu Completed in 0ms
+354 timing idealTree:node_modules/@rollup/rollup-linux-x64-musl Completed in 0ms
+355 timing idealTree:node_modules/@rollup/rollup-openbsd-x64 Completed in 0ms
+356 timing idealTree:node_modules/@rollup/rollup-openharmony-arm64 Completed in 0ms
+357 timing idealTree:node_modules/@rollup/rollup-win32-arm64-msvc Completed in 0ms
+358 timing idealTree:node_modules/@rollup/rollup-win32-ia32-msvc Completed in 0ms
+359 timing idealTree:node_modules/@rollup/rollup-win32-x64-gnu Completed in 0ms
+360 timing idealTree:node_modules/@rollup/rollup-win32-x64-msvc Completed in 0ms
+361 timing idealTree:node_modules/@types/estree Completed in 0ms
+362 timing idealTree:node_modules/source-map-js Completed in 0ms
+363 silly fetch manifest vue@3.5.32
+364 silly placeDep ROOT @vue/compiler-dom@3.5.32 OK for: vue@3.5.32 want: 3.5.32
+365 silly fetch manifest @vue/compiler-core@3.5.32
+366 silly placeDep ROOT @vue/compiler-sfc@3.5.32 OK for: vue@3.5.32 want: 3.5.32
+367 silly fetch manifest magic-string@^0.30.21
+368 silly fetch manifest @babel/parser@^7.29.2
+369 silly fetch manifest estree-walker@^2.0.2
+370 silly fetch manifest @vue/compiler-ssr@3.5.32
+371 silly placeDep ROOT @vue/runtime-dom@3.5.32 OK for: vue@3.5.32 want: 3.5.32
+372 silly fetch manifest csstype@^3.2.3
+373 silly fetch manifest @vue/reactivity@3.5.32
+374 silly fetch manifest @vue/runtime-core@3.5.32
+375 silly placeDep ROOT @vue/server-renderer@3.5.32 OK for: vue@3.5.32 want: 3.5.32
+376 silly placeDep ROOT @vue/shared@3.5.32 OK for: vue@3.5.32 want: 3.5.32
+377 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/estree-walker 174ms (cache miss)
+378 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/magic-string 228ms (cache miss)
+379 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/csstype 245ms (cache miss)
+380 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue%2fcompiler-core 254ms (cache miss)
+381 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue%2fcompiler-ssr 273ms (cache miss)
+382 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@babel%2fparser 383ms (cache miss)
+383 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue%2freactivity 441ms (cache miss)
+384 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue%2fruntime-core 464ms (cache miss)
+385 timing idealTree:node_modules/vue Completed in 477ms
+386 silly placeDep ROOT @vue/compiler-core@3.5.32 OK for: @vue/compiler-dom@3.5.32 want: 3.5.32
+387 silly fetch manifest entities@^7.0.1
+388 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/entities 187ms (cache miss)
+389 timing idealTree:node_modules/@vue/compiler-dom Completed in 191ms
+390 silly placeDep ROOT @babel/parser@7.29.2 OK for: @vue/compiler-core@3.5.32 want: ^7.29.2
+391 silly fetch manifest @babel/types@^7.29.0
+392 silly placeDep ROOT entities@7.0.1 OK for: @vue/compiler-core@3.5.32 want: ^7.0.1
+393 silly placeDep ROOT estree-walker@2.0.2 OK for: @vue/compiler-core@3.5.32 want: ^2.0.2
+394 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@babel%2ftypes 402ms (cache miss)
+395 timing idealTree:node_modules/@vue/compiler-core Completed in 407ms
+396 silly placeDep ROOT @babel/types@7.29.0 OK for: @babel/parser@7.29.2 want: ^7.29.0
+397 silly fetch manifest @babel/helper-string-parser@^7.27.1
+398 silly fetch manifest @babel/helper-validator-identifier@^7.28.5
+399 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@babel%2fhelper-validator-identifier 325ms (cache miss)
+400 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@babel%2fhelper-string-parser 328ms (cache miss)
+401 timing idealTree:node_modules/@babel/parser Completed in 330ms
+402 silly placeDep ROOT @babel/helper-string-parser@7.27.1 OK for: @babel/types@7.29.0 want: ^7.27.1
+403 silly placeDep ROOT @babel/helper-validator-identifier@7.28.5 OK for: @babel/types@7.29.0 want: ^7.28.5
+404 timing idealTree:node_modules/@babel/types Completed in 2ms
+405 timing idealTree:node_modules/@babel/helper-string-parser Completed in 0ms
+406 timing idealTree:node_modules/@babel/helper-validator-identifier Completed in 0ms
+407 silly placeDep ROOT @vue/compiler-ssr@3.5.32 OK for: @vue/compiler-sfc@3.5.32 want: 3.5.32
+408 silly placeDep ROOT magic-string@0.30.21 OK for: @vue/compiler-sfc@3.5.32 want: ^0.30.21
+409 silly fetch manifest @jridgewell/sourcemap-codec@^1.5.5
+410 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@jridgewell%2fsourcemap-codec 304ms (cache miss)
+411 timing idealTree:node_modules/@vue/compiler-sfc Completed in 308ms
+412 timing idealTree:node_modules/@vue/compiler-ssr Completed in 0ms
+413 silly placeDep ROOT @vue/reactivity@3.5.32 OK for: @vue/runtime-dom@3.5.32 want: 3.5.32
+414 silly placeDep ROOT @vue/runtime-core@3.5.32 OK for: @vue/runtime-dom@3.5.32 want: 3.5.32
+415 silly placeDep ROOT csstype@3.2.3 OK for: @vue/runtime-dom@3.5.32 want: ^3.2.3
+416 timing idealTree:node_modules/@vue/runtime-dom Completed in 3ms
+417 timing idealTree:node_modules/@vue/reactivity Completed in 0ms
+418 timing idealTree:node_modules/@vue/runtime-core Completed in 0ms
+419 timing idealTree:node_modules/@vue/server-renderer Completed in 0ms
+420 timing idealTree:node_modules/@vue/shared Completed in 0ms
+421 timing idealTree:node_modules/csstype Completed in 0ms
+422 timing idealTree:node_modules/entities Completed in 0ms
+423 timing idealTree:node_modules/estree-walker Completed in 0ms
+424 silly placeDep ROOT @jridgewell/sourcemap-codec@1.5.5 OK for: magic-string@0.30.21 want: ^1.5.5
+425 timing idealTree:node_modules/magic-string Completed in 1ms
+426 timing idealTree:node_modules/@jridgewell/sourcemap-codec Completed in 0ms
+427 silly placeDep ROOT http-parser-js@0.5.10 OK for: websocket-driver@0.7.4 want: >=0.5.1
+428 silly placeDep ROOT safe-buffer@5.2.1 OK for: websocket-driver@0.7.4 want: >=5.1.0
+429 silly placeDep ROOT websocket-extensions@0.1.4 OK for: websocket-driver@0.7.4 want: >=0.1.1
+430 timing idealTree:node_modules/websocket-driver Completed in 3ms
+431 timing idealTree:node_modules/http-parser-js Completed in 0ms
+432 timing idealTree:node_modules/safe-buffer Completed in 0ms
+433 timing idealTree:node_modules/websocket-extensions Completed in 0ms
+434 timing idealTree:node_modules/zrender Completed in 0ms
+435 timing idealTree:buildDeps Completed in 16548ms
+436 timing idealTree:fixDepFlags Completed in 1ms
+437 timing idealTree Completed in 16588ms
+438 timing reify:loadTrees Completed in 16588ms
+439 timing reify:diffTrees Completed in 2ms
+440 silly reify moves {}
+441 timing reify:retireShallow Completed in 0ms
+442 timing reify:createSparse Completed in 87ms
+443 timing reify:loadBundles Completed in 0ms
+444 silly audit bulk request {
+444 silly audit   '@stomp/stompjs': [ '7.3.0' ],
+444 silly audit   '@vitejs/plugin-vue': [ '5.2.4' ],
+444 silly audit   vue: [ '3.5.32' ],
+444 silly audit   vite: [ '5.4.21' ],
+444 silly audit   echarts: [ '5.6.0' ],
+444 silly audit   'sockjs-client': [ '1.6.1' ],
+444 silly audit   tslib: [ '2.3.0' ],
+444 silly audit   zrender: [ '5.6.1' ],
+444 silly audit   debug: [ '3.2.7' ],
+444 silly audit   eventsource: [ '2.0.2' ],
+444 silly audit   'faye-websocket': [ '0.11.4' ],
+444 silly audit   inherits: [ '2.0.4' ],
+444 silly audit   'url-parse': [ '1.5.10' ],
+444 silly audit   ms: [ '2.1.3' ],
+444 silly audit   'websocket-driver': [ '0.7.4' ],
+444 silly audit   querystringify: [ '2.2.0' ],
+444 silly audit   'requires-port': [ '1.0.0' ],
+444 silly audit   esbuild: [ '0.21.5' ],
+444 silly audit   fsevents: [ '2.3.3' ],
+444 silly audit   postcss: [ '8.5.10' ],
+444 silly audit   rollup: [ '4.60.2' ],
+444 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+444 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+444 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+444 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+444 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+444 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+444 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+444 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+444 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+444 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+444 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+444 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+444 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+444 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+444 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+444 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+444 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+444 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+444 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+444 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+444 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+444 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+444 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+444 silly audit   nanoid: [ '3.3.11' ],
+444 silly audit   picocolors: [ '1.1.1' ],
+444 silly audit   'source-map-js': [ '1.2.1' ],
+444 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-android-arm64': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.2' ],
+444 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.2' ],
+444 silly audit   '@types/estree': [ '1.0.8' ],
+444 silly audit   '@vue/compiler-dom': [ '3.5.32' ],
+444 silly audit   '@vue/compiler-sfc': [ '3.5.32' ],
+444 silly audit   '@vue/runtime-dom': [ '3.5.32' ],
+444 silly audit   '@vue/server-renderer': [ '3.5.32' ],
+444 silly audit   '@vue/shared': [ '3.5.32' ],
+444 silly audit   '@vue/compiler-core': [ '3.5.32' ],
+444 silly audit   '@babel/parser': [ '7.29.2' ],
+444 silly audit   entities: [ '7.0.1' ],
+444 silly audit   'estree-walker': [ '2.0.2' ],
+444 silly audit   '@babel/types': [ '7.29.0' ],
+444 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+444 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+444 silly audit   '@vue/compiler-ssr': [ '3.5.32' ],
+444 silly audit   'magic-string': [ '0.30.21' ],
+444 silly audit   '@vue/reactivity': [ '3.5.32' ],
+444 silly audit   '@vue/runtime-core': [ '3.5.32' ],
+444 silly audit   csstype: [ '3.2.3' ],
+444 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+444 silly audit   'http-parser-js': [ '0.5.10' ],
+444 silly audit   'safe-buffer': [ '5.2.1' ],
+444 silly audit   'websocket-extensions': [ '0.1.4' ]
+444 silly audit }
+445 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-win32-ia32-msvc
+446 silly reify mark deleted [
+446 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+446 silly reify ]
+447 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-win32-arm64-msvc
+448 silly reify mark deleted [
+448 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+448 silly reify ]
+449 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-openharmony-arm64
+450 silly reify mark deleted [
+450 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-openharmony-arm64'
+450 silly reify ]
+451 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-openbsd-x64
+452 silly reify mark deleted [
+452 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-openbsd-x64'
+452 silly reify ]
+453 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-x64-musl
+454 silly reify mark deleted [
+454 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-x64-musl'
+454 silly reify ]
+455 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-x64-gnu
+456 silly reify mark deleted [
+456 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+456 silly reify ]
+457 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-s390x-gnu
+458 silly reify mark deleted [
+458 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+458 silly reify ]
+459 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-riscv64-musl
+460 silly reify mark deleted [
+460 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+460 silly reify ]
+461 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-riscv64-gnu
+462 silly reify mark deleted [
+462 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+462 silly reify ]
+463 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-ppc64-musl
+464 silly reify mark deleted [
+464 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+464 silly reify ]
+465 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-ppc64-gnu
+466 silly reify mark deleted [
+466 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+466 silly reify ]
+467 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-loong64-musl
+468 silly reify mark deleted [
+468 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+468 silly reify ]
+469 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-loong64-gnu
+470 silly reify mark deleted [
+470 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+470 silly reify ]
+471 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-arm64-musl
+472 silly reify mark deleted [
+472 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+472 silly reify ]
+473 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-arm64-gnu
+474 silly reify mark deleted [
+474 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+474 silly reify ]
+475 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-arm-musleabihf
+476 silly reify mark deleted [
+476 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+476 silly reify ]
+477 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-linux-arm-gnueabihf
+478 silly reify mark deleted [
+478 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+478 silly reify ]
+479 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-freebsd-x64
+480 silly reify mark deleted [
+480 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-freebsd-x64'
+480 silly reify ]
+481 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-freebsd-arm64
+482 silly reify mark deleted [
+482 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-freebsd-arm64'
+482 silly reify ]
+483 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-darwin-x64
+484 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-darwin-x64' ]
+485 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-darwin-arm64
+486 silly reify mark deleted [
+486 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-darwin-arm64'
+486 silly reify ]
+487 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-android-arm64
+488 silly reify mark deleted [
+488 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-android-arm64'
+488 silly reify ]
+489 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@rollup\rollup-android-arm-eabi
+490 silly reify mark deleted [
+490 silly reify   'D:\\DashBoard\\frontend\\node_modules\\@rollup\\rollup-android-arm-eabi'
+490 silly reify ]
+491 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\win32-ia32
+492 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\win32-ia32' ]
+493 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\win32-arm64
+494 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\win32-arm64' ]
+495 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\sunos-x64
+496 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\sunos-x64' ]
+497 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\openbsd-x64
+498 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\openbsd-x64' ]
+499 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\netbsd-x64
+500 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\netbsd-x64' ]
+501 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\linux-x64
+502 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\linux-x64' ]
+503 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\linux-s390x
+504 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\linux-s390x' ]
+505 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\linux-riscv64
+506 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\linux-riscv64' ]
+507 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\linux-ppc64
+508 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\linux-ppc64' ]
+509 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\linux-mips64el
+510 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\linux-mips64el' ]
+511 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\linux-loong64
+512 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\linux-loong64' ]
+513 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\linux-ia32
+514 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\linux-ia32' ]
+515 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\linux-arm64
+516 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\linux-arm64' ]
+517 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\linux-arm
+518 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\linux-arm' ]
+519 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\freebsd-x64
+520 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\freebsd-x64' ]
+521 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\freebsd-arm64
+522 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\freebsd-arm64' ]
+523 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\darwin-x64
+524 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\darwin-x64' ]
+525 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\darwin-arm64
+526 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\darwin-arm64' ]
+527 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\android-x64
+528 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\android-x64' ]
+529 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\android-arm64
+530 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\android-arm64' ]
+531 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\android-arm
+532 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\android-arm' ]
+533 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\@esbuild\aix-ppc64
+534 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\@esbuild\\aix-ppc64' ]
+535 verbose reify failed optional dependency D:\DashBoard\frontend\node_modules\fsevents
+536 silly reify mark deleted [ 'D:\\DashBoard\\frontend\\node_modules\\fsevents' ]
+537 timing reifyNode:node_modules/@rollup/rollup-win32-ia32-msvc Completed in 15ms
+538 timing reifyNode:node_modules/@rollup/rollup-win32-arm64-msvc Completed in 15ms
+539 timing reifyNode:node_modules/@rollup/rollup-openharmony-arm64 Completed in 15ms
+540 timing reifyNode:node_modules/@rollup/rollup-openbsd-x64 Completed in 15ms
+541 timing reifyNode:node_modules/@rollup/rollup-linux-x64-musl Completed in 15ms
+542 timing reifyNode:node_modules/@rollup/rollup-linux-x64-gnu Completed in 15ms
+543 timing reifyNode:node_modules/@rollup/rollup-linux-s390x-gnu Completed in 16ms
+544 timing reifyNode:node_modules/@rollup/rollup-linux-riscv64-musl Completed in 16ms
+545 timing reifyNode:node_modules/@rollup/rollup-linux-riscv64-gnu Completed in 16ms
+546 timing reifyNode:node_modules/@rollup/rollup-linux-ppc64-musl Completed in 16ms
+547 timing reifyNode:node_modules/@rollup/rollup-linux-ppc64-gnu Completed in 16ms
+548 timing reifyNode:node_modules/@rollup/rollup-linux-loong64-musl Completed in 16ms
+549 timing reifyNode:node_modules/@rollup/rollup-linux-loong64-gnu Completed in 16ms
+550 timing reifyNode:node_modules/@rollup/rollup-linux-arm64-musl Completed in 16ms
+551 timing reifyNode:node_modules/@rollup/rollup-linux-arm64-gnu Completed in 16ms
+552 timing reifyNode:node_modules/@rollup/rollup-linux-arm-musleabihf Completed in 16ms
+553 timing reifyNode:node_modules/@rollup/rollup-linux-arm-gnueabihf Completed in 16ms
+554 timing reifyNode:node_modules/@rollup/rollup-freebsd-x64 Completed in 16ms
+555 timing reifyNode:node_modules/@rollup/rollup-freebsd-arm64 Completed in 16ms
+556 timing reifyNode:node_modules/@rollup/rollup-darwin-x64 Completed in 16ms
+557 timing reifyNode:node_modules/@rollup/rollup-darwin-arm64 Completed in 16ms
+558 timing reifyNode:node_modules/@rollup/rollup-android-arm64 Completed in 16ms
+559 timing reifyNode:node_modules/@rollup/rollup-android-arm-eabi Completed in 16ms
+560 timing reifyNode:node_modules/@esbuild/win32-ia32 Completed in 16ms
+561 timing reifyNode:node_modules/@esbuild/win32-arm64 Completed in 16ms
+562 timing reifyNode:node_modules/@esbuild/sunos-x64 Completed in 16ms
+563 timing reifyNode:node_modules/@esbuild/openbsd-x64 Completed in 16ms
+564 timing reifyNode:node_modules/@esbuild/netbsd-x64 Completed in 16ms
+565 timing reifyNode:node_modules/@esbuild/linux-x64 Completed in 16ms
+566 timing reifyNode:node_modules/@esbuild/linux-s390x Completed in 16ms
+567 timing reifyNode:node_modules/@esbuild/linux-riscv64 Completed in 17ms
+568 timing reifyNode:node_modules/@esbuild/linux-ppc64 Completed in 17ms
+569 timing reifyNode:node_modules/@esbuild/linux-mips64el Completed in 17ms
+570 timing reifyNode:node_modules/@esbuild/linux-loong64 Completed in 17ms
+571 timing reifyNode:node_modules/@esbuild/linux-ia32 Completed in 17ms
+572 timing reifyNode:node_modules/@esbuild/linux-arm64 Completed in 17ms
+573 timing reifyNode:node_modules/@esbuild/linux-arm Completed in 17ms
+574 timing reifyNode:node_modules/@esbuild/freebsd-x64 Completed in 17ms
+575 timing reifyNode:node_modules/@esbuild/freebsd-arm64 Completed in 17ms
+576 timing reifyNode:node_modules/@esbuild/darwin-x64 Completed in 17ms
+577 timing reifyNode:node_modules/@esbuild/darwin-arm64 Completed in 17ms
+578 timing reifyNode:node_modules/@esbuild/android-x64 Completed in 16ms
+579 timing reifyNode:node_modules/@esbuild/android-arm64 Completed in 16ms
+580 timing reifyNode:node_modules/@esbuild/android-arm Completed in 16ms
+581 timing reifyNode:node_modules/@esbuild/aix-ppc64 Completed in 16ms
+582 timing reifyNode:node_modules/fsevents Completed in 16ms
+583 silly tarball no local data for websocket-extensions@https://repo.huaweicloud.com/repository/npm/websocket-extensions/-/websocket-extensions-0.1.4.tgz. Extracting by manifest.
+584 silly tarball no local data for @jridgewell/sourcemap-codec@https://repo.huaweicloud.com/repository/npm/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz. Extracting by manifest.
+585 silly tarball no local data for safe-buffer@https://repo.huaweicloud.com/repository/npm/safe-buffer/-/safe-buffer-5.2.1.tgz. Extracting by manifest.
+586 silly tarball no local data for http-parser-js@https://repo.huaweicloud.com/repository/npm/http-parser-js/-/http-parser-js-0.5.10.tgz. Extracting by manifest.
+587 silly tarball no local data for @vue/reactivity@https://repo.huaweicloud.com/repository/npm/@vue/reactivity/-/reactivity-3.5.32.tgz. Extracting by manifest.
+588 silly tarball no local data for magic-string@https://repo.huaweicloud.com/repository/npm/magic-string/-/magic-string-0.30.21.tgz. Extracting by manifest.
+589 silly tarball no local data for @babel/helper-validator-identifier@https://repo.huaweicloud.com/repository/npm/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz. Extracting by manifest.
+590 silly tarball no local data for csstype@https://repo.huaweicloud.com/repository/npm/csstype/-/csstype-3.2.3.tgz. Extracting by manifest.
+591 silly tarball no local data for @vue/runtime-core@https://repo.huaweicloud.com/repository/npm/@vue/runtime-core/-/runtime-core-3.5.32.tgz. Extracting by manifest.
+592 silly tarball no local data for entities@https://repo.huaweicloud.com/repository/npm/entities/-/entities-7.0.1.tgz. Extracting by manifest.
+593 silly tarball no local data for @babel/helper-string-parser@https://repo.huaweicloud.com/repository/npm/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz. Extracting by manifest.
+594 silly tarball no local data for estree-walker@https://repo.huaweicloud.com/repository/npm/estree-walker/-/estree-walker-2.0.2.tgz. Extracting by manifest.
+595 silly tarball no local data for @vue/compiler-ssr@https://repo.huaweicloud.com/repository/npm/@vue/compiler-ssr/-/compiler-ssr-3.5.32.tgz. Extracting by manifest.
+596 silly tarball no local data for @babel/types@https://repo.huaweicloud.com/repository/npm/@babel/types/-/types-7.29.0.tgz. Extracting by manifest.
+597 silly tarball no local data for @babel/parser@https://repo.huaweicloud.com/repository/npm/@babel/parser/-/parser-7.29.2.tgz. Extracting by manifest.
+598 silly tarball no local data for @vue/server-renderer@https://repo.huaweicloud.com/repository/npm/@vue/server-renderer/-/server-renderer-3.5.32.tgz. Extracting by manifest.
+599 silly tarball no local data for @vue/compiler-core@https://repo.huaweicloud.com/repository/npm/@vue/compiler-core/-/compiler-core-3.5.32.tgz. Extracting by manifest.
+600 silly tarball no local data for @vue/runtime-dom@https://repo.huaweicloud.com/repository/npm/@vue/runtime-dom/-/runtime-dom-3.5.32.tgz. Extracting by manifest.
+601 silly tarball no local data for @vue/shared@https://repo.huaweicloud.com/repository/npm/@vue/shared/-/shared-3.5.32.tgz. Extracting by manifest.
+602 silly tarball no local data for @types/estree@https://repo.huaweicloud.com/repository/npm/@types/estree/-/estree-1.0.8.tgz. Extracting by manifest.
+603 silly tarball no local data for @vue/compiler-dom@https://repo.huaweicloud.com/repository/npm/@vue/compiler-dom/-/compiler-dom-3.5.32.tgz. Extracting by manifest.
+604 silly tarball no local data for @vue/compiler-sfc@https://repo.huaweicloud.com/repository/npm/@vue/compiler-sfc/-/compiler-sfc-3.5.32.tgz. Extracting by manifest.
+605 silly tarball no local data for @esbuild/win32-x64@https://repo.huaweicloud.com/repository/npm/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz. Extracting by manifest.
+606 silly tarball no local data for @rollup/rollup-win32-x64-gnu@https://repo.huaweicloud.com/repository/npm/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.60.2.tgz. Extracting by manifest.
+607 silly tarball no local data for @rollup/rollup-win32-x64-msvc@https://repo.huaweicloud.com/repository/npm/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.60.2.tgz. Extracting by manifest.
+608 silly tarball no local data for source-map-js@https://repo.huaweicloud.com/repository/npm/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+609 silly tarball no local data for picocolors@https://repo.huaweicloud.com/repository/npm/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+610 silly tarball no local data for postcss@https://repo.huaweicloud.com/repository/npm/postcss/-/postcss-8.5.10.tgz. Extracting by manifest.
+611 silly tarball no local data for nanoid@https://repo.huaweicloud.com/repository/npm/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+612 silly tarball no local data for rollup@https://repo.huaweicloud.com/repository/npm/rollup/-/rollup-4.60.2.tgz. Extracting by manifest.
+613 silly tarball no local data for esbuild@https://repo.huaweicloud.com/repository/npm/esbuild/-/esbuild-0.21.5.tgz. Extracting by manifest.
+614 silly tarball no local data for eventsource@https://repo.huaweicloud.com/repository/npm/eventsource/-/eventsource-2.0.2.tgz. Extracting by manifest.
+615 silly tarball no local data for websocket-driver@https://repo.huaweicloud.com/repository/npm/websocket-driver/-/websocket-driver-0.7.4.tgz. Extracting by manifest.
+616 silly tarball no local data for querystringify@https://repo.huaweicloud.com/repository/npm/querystringify/-/querystringify-2.2.0.tgz. Extracting by manifest.
+617 silly tarball no local data for requires-port@https://repo.huaweicloud.com/repository/npm/requires-port/-/requires-port-1.0.0.tgz. Extracting by manifest.
+618 silly tarball no local data for faye-websocket@https://repo.huaweicloud.com/repository/npm/faye-websocket/-/faye-websocket-0.11.4.tgz. Extracting by manifest.
+619 silly tarball no local data for url-parse@https://repo.huaweicloud.com/repository/npm/url-parse/-/url-parse-1.5.10.tgz. Extracting by manifest.
+620 silly tarball no local data for ms@https://repo.huaweicloud.com/repository/npm/ms/-/ms-2.1.3.tgz. Extracting by manifest.
+621 silly tarball no local data for inherits@https://repo.huaweicloud.com/repository/npm/inherits/-/inherits-2.0.4.tgz. Extracting by manifest.
+622 silly tarball no local data for echarts@https://repo.huaweicloud.com/repository/npm/echarts/-/echarts-5.6.0.tgz. Extracting by manifest.
+623 silly tarball no local data for debug@https://repo.huaweicloud.com/repository/npm/debug/-/debug-3.2.7.tgz. Extracting by manifest.
+624 silly tarball no local data for tslib@https://repo.huaweicloud.com/repository/npm/tslib/-/tslib-2.3.0.tgz. Extracting by manifest.
+625 silly tarball no local data for @vitejs/plugin-vue@https://repo.huaweicloud.com/repository/npm/@vitejs/plugin-vue/-/plugin-vue-5.2.4.tgz. Extracting by manifest.
+626 silly tarball no local data for zrender@https://repo.huaweicloud.com/repository/npm/zrender/-/zrender-5.6.1.tgz. Extracting by manifest.
+627 silly tarball no local data for vue@https://repo.huaweicloud.com/repository/npm/vue/-/vue-3.5.32.tgz. Extracting by manifest.
+628 silly tarball no local data for vite@https://repo.huaweicloud.com/repository/npm/vite/-/vite-5.4.21.tgz. Extracting by manifest.
+629 silly tarball no local data for sockjs-client@https://repo.huaweicloud.com/repository/npm/sockjs-client/-/sockjs-client-1.6.1.tgz. Extracting by manifest.
+630 silly tarball no local data for @stomp/stompjs@https://repo.huaweicloud.com/repository/npm/@stomp/stompjs/-/stompjs-7.3.0.tgz. Extracting by manifest.
+631 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/estree-walker/-/estree-walker-2.0.2.tgz 173ms (cache miss)
+632 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/safe-buffer/-/safe-buffer-5.2.1.tgz 184ms (cache miss)
+633 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/http-parser-js/-/http-parser-js-0.5.10.tgz 188ms (cache miss)
+634 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue/compiler-ssr/-/compiler-ssr-3.5.32.tgz 186ms (cache miss)
+635 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz 187ms (cache miss)
+636 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz 194ms (cache miss)
+637 timing reifyNode:node_modules/http-parser-js Completed in 242ms
+638 timing reifyNode:node_modules/safe-buffer Completed in 246ms
+639 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@types/estree/-/estree-1.0.8.tgz 193ms (cache miss)
+640 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue/shared/-/shared-3.5.32.tgz 198ms (cache miss)
+641 timing reifyNode:node_modules/@vue/compiler-ssr Completed in 252ms
+642 timing reifyNode:node_modules/@babel/helper-string-parser Completed in 261ms
+643 timing reifyNode:node_modules/@types/estree Completed in 262ms
+644 http fetch POST 405 https://repo.huaweicloud.com/repository/npm/-/npm/v1/security/advisories/bulk 287ms
+645 silly audit bulk request failed [object Object]
+646 timing reifyNode:node_modules/@babel/helper-validator-identifier Completed in 334ms
+647 timing reifyNode:node_modules/@vue/shared Completed in 337ms
+648 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/requires-port/-/requires-port-1.0.0.tgz 277ms (cache miss)
+649 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/querystringify/-/querystringify-2.2.0.tgz 286ms (cache miss)
+650 timing reifyNode:node_modules/querystringify Completed in 345ms
+651 timing reifyNode:node_modules/requires-port Completed in 395ms
+652 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/websocket-extensions/-/websocket-extensions-0.1.4.tgz 355ms (cache miss)
+653 timing reifyNode:node_modules/websocket-extensions Completed in 411ms
+654 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/faye-websocket/-/faye-websocket-0.11.4.tgz 363ms (cache miss)
+655 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/ms/-/ms-2.1.3.tgz 384ms (cache miss)
+656 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/inherits/-/inherits-2.0.4.tgz 389ms (cache miss)
+657 timing reifyNode:node_modules/ms Completed in 457ms
+658 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/picocolors/-/picocolors-1.1.1.tgz 402ms (cache miss)
+659 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/nanoid/-/nanoid-3.3.11.tgz 413ms (cache miss)
+660 timing reifyNode:node_modules/inherits Completed in 470ms
+661 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue/reactivity/-/reactivity-3.5.32.tgz 429ms (cache miss)
+662 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue/server-renderer/-/server-renderer-3.5.32.tgz 427ms (cache miss)
+663 timing reifyNode:node_modules/@vue/reactivity Completed in 485ms
+664 timing reifyNode:node_modules/@vue/server-renderer Completed in 486ms
+665 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/tslib/-/tslib-2.3.0.tgz 418ms (cache miss)
+666 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue/compiler-core/-/compiler-core-3.5.32.tgz 437ms (cache miss)
+667 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/magic-string/-/magic-string-0.30.21.tgz 447ms (cache miss)
+668 timing reifyNode:node_modules/@vue/compiler-core Completed in 499ms
+669 timing reifyNode:node_modules/magic-string Completed in 501ms
+670 timing reifyNode:node_modules/estree-walker Completed in 502ms
+671 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/url-parse/-/url-parse-1.5.10.tgz 441ms (cache miss)
+672 timing reifyNode:node_modules/picocolors Completed in 504ms
+673 timing reifyNode:node_modules/url-parse Completed in 508ms
+674 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/esbuild/-/esbuild-0.21.5.tgz 461ms (cache miss)
+675 timing reifyNode:node_modules/esbuild Completed in 523ms
+676 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue/runtime-core/-/runtime-core-3.5.32.tgz 484ms (cache miss)
+677 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/eventsource/-/eventsource-2.0.2.tgz 477ms (cache miss)
+678 timing reifyNode:node_modules/@vue/runtime-core Completed in 537ms
+679 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/debug/-/debug-3.2.7.tgz 471ms (cache miss)
+680 timing reifyNode:node_modules/eventsource Completed in 539ms
+681 timing reifyNode:node_modules/faye-websocket Completed in 540ms
+682 timing reifyNode:node_modules/debug Completed in 542ms
+683 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue/compiler-dom/-/compiler-dom-3.5.32.tgz 491ms (cache miss)
+684 timing reifyNode:node_modules/@vue/compiler-dom Completed in 550ms
+685 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/csstype/-/csstype-3.2.3.tgz 506ms (cache miss)
+686 timing reifyNode:node_modules/csstype Completed in 554ms
+687 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vitejs/plugin-vue/-/plugin-vue-5.2.4.tgz 483ms (cache miss)
+688 timing reifyNode:node_modules/tslib Completed in 554ms
+689 timing reifyNode:node_modules/@vitejs/plugin-vue Completed in 558ms
+690 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/websocket-driver/-/websocket-driver-0.7.4.tgz 509ms (cache miss)
+691 timing reifyNode:node_modules/websocket-driver Completed in 572ms
+692 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 538ms (cache miss)
+693 timing reifyNode:node_modules/@jridgewell/sourcemap-codec Completed in 586ms
+694 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/source-map-js/-/source-map-js-1.2.1.tgz 540ms (cache miss)
+695 timing reifyNode:node_modules/source-map-js Completed in 600ms
+696 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue/runtime-dom/-/runtime-dom-3.5.32.tgz 555ms (cache miss)
+697 timing reifyNode:node_modules/@vue/runtime-dom Completed in 612ms
+698 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@babel/parser/-/parser-7.29.2.tgz 590ms (cache miss)
+699 timing reifyNode:node_modules/nanoid Completed in 644ms
+700 timing reifyNode:node_modules/@babel/parser Completed in 645ms
+701 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.60.2.tgz 602ms (cache miss)
+702 timing reifyNode:node_modules/@rollup/rollup-win32-x64-gnu Completed in 657ms
+703 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@vue/compiler-sfc/-/compiler-sfc-3.5.32.tgz 619ms (cache miss)
+704 timing reifyNode:node_modules/@vue/compiler-sfc Completed in 675ms
+705 http fetch POST 405 https://repo.huaweicloud.com/repository/npm/-/npm/v1/security/audits/quick 366ms
+706 verbose audit error HttpErrorGeneral: 405 Method Not Allowed - POST https://repo.huaweicloud.com/repository/npm/-/npm/v1/security/audits/quick
+706 verbose audit error     at E:\node.js\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:95:15
+706 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+706 verbose audit error     at async [getReport] (E:\node.js\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:335:21)
+706 verbose audit error     at async AuditReport.run (E:\node.js\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:106:19) {
+706 verbose audit error   headers: [Object: null prototype] {
+706 verbose audit error     date: [ 'Tue, 21 Apr 2026 17:56:40 GMT' ],
+706 verbose audit error     'content-type': [ 'application/vnd.npm.install-v1+json;charset=UTF-8' ],
+706 verbose audit error     'transfer-encoding': [ 'chunked' ],
+706 verbose audit error     connection: [ 'keep-alive' ],
+706 verbose audit error     server: [ 'openresty' ],
+706 verbose audit error     'set-cookie': [
+706 verbose audit error       'HWWAFSESTIME=1776794198805; path=/',
+706 verbose audit error       'HWWAFSESID=2d05688d6c22d7c556; path=/'
+706 verbose audit error     ],
+706 verbose audit error     'lubanops-gtrace-id': [ '648622-1776794200401-31795277' ],
+706 verbose audit error     'lubanops-ntrace-id': [ '648622-1776794200401-31795277' ],
+706 verbose audit error     'lubanops-nenv-id': [ '269996' ],
+706 verbose audit error     'x-ccdn-origin-time': [ '120' ],
+706 verbose audit error     via: [
+706 verbose audit error       'CHN-HAzhengzhou-AREACT1-CACHE3[284],CHN-HAzhengzhou-AREACT1-CACHE9[190,TCP_MISS,282],CHN-SH-GLOBAL4-CACHE111[123],CHN-SH-GLOBAL4-CACHE102[120,TCP_MISS,122]'
+706 verbose audit error     ],
+706 verbose audit error     'x-hcs-proxy-type': [ '0' ],
+706 verbose audit error     'x-ccdn-cachettl': [ '600' ],
+706 verbose audit error     'x-ccdn-attack-reported': [ '1' ],
+706 verbose audit error     'x-fetch-attempts': [ '1' ]
+706 verbose audit error   },
+706 verbose audit error   statusCode: 405,
+706 verbose audit error   code: 'E405',
+706 verbose audit error   method: 'POST',
+706 verbose audit error   uri: 'https://repo.huaweicloud.com/repository/npm/-/npm/v1/security/audits/quick',
+706 verbose audit error   body: { errors: [ [Object] ] },
+706 verbose audit error   pkgid: 'quick'
+706 verbose audit error }
+707 silly audit error [object Object]
+708 timing auditReport:getReport Completed in 685ms
+709 silly audit report null
+710 timing reify:audit Completed in 686ms
+711 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.60.2.tgz 644ms (cache miss)
+712 timing reifyNode:node_modules/@rollup/rollup-win32-x64-msvc Completed in 699ms
+713 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/postcss/-/postcss-8.5.10.tgz 745ms (cache miss)
+714 timing reifyNode:node_modules/postcss Completed in 802ms
+715 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/rollup/-/rollup-4.60.2.tgz 764ms (cache miss)
+716 timing reifyNode:node_modules/rollup Completed in 825ms
+717 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/vue/-/vue-3.5.32.tgz 802ms (cache miss)
+718 timing reifyNode:node_modules/vue Completed in 873ms
+719 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/vite/-/vite-5.4.21.tgz 820ms (cache miss)
+720 timing reifyNode:node_modules/vite Completed in 890ms
+721 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/sockjs-client/-/sockjs-client-1.6.1.tgz 825ms (cache miss)
+722 timing reifyNode:node_modules/sockjs-client Completed in 899ms
+723 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@stomp/stompjs/-/stompjs-7.3.0.tgz 856ms (cache miss)
+724 timing reifyNode:node_modules/@stomp/stompjs Completed in 933ms
+725 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/entities/-/entities-7.0.1.tgz 911ms (cache miss)
+726 timing reifyNode:node_modules/entities Completed in 961ms
+727 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz 926ms (cache miss)
+728 timing reifyNode:node_modules/@esbuild/win32-x64 Completed in 980ms
+729 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/@babel/types/-/types-7.29.0.tgz 1108ms (cache miss)
+730 timing reifyNode:node_modules/@babel/types Completed in 1160ms
+731 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/zrender/-/zrender-5.6.1.tgz 1492ms (cache miss)
+732 timing reifyNode:node_modules/zrender Completed in 1562ms
+733 http fetch GET 200 https://repo.huaweicloud.com/repository/npm/echarts/-/echarts-5.6.0.tgz 3529ms (cache miss)
+734 timing reifyNode:node_modules/echarts Completed in 3597ms
+735 timing reify:unpack Completed in 3599ms
+736 timing reify:unretire Completed in 0ms
+737 timing build:queue Completed in 5ms
+738 timing build:link:node_modules/@babel/parser Completed in 19ms
+739 timing build:link:node_modules/vite Completed in 18ms
+740 timing build:link:node_modules/nanoid Completed in 25ms
+741 timing build:link:node_modules/esbuild Completed in 31ms
+742 timing build:link:node_modules/rollup Completed in 35ms
+743 timing build:link Completed in 36ms
+744 timing build:run:install Completed in 1ms
+745 info run esbuild@0.21.5 postinstall node_modules/esbuild node install.js
+746 info run esbuild@0.21.5 postinstall { code: 0, signal: null }
+747 timing build:run:postinstall:node_modules/esbuild Completed in 1800ms
+748 timing build:run:postinstall Completed in 1800ms
+749 timing build:deps Completed in 1842ms
+750 timing build Completed in 1842ms
+751 timing reify:build Completed in 1844ms
+752 timing reify:trash Completed in 19ms
+753 timing reify:save Completed in 27ms
+754 timing reify Completed in 22206ms
+755 silly ADD node_modules/websocket-extensions
+756 silly ADD node_modules/safe-buffer
+757 silly ADD node_modules/http-parser-js
+758 silly ADD node_modules/@jridgewell/sourcemap-codec
+759 silly ADD node_modules/csstype
+760 silly ADD node_modules/@vue/runtime-core
+761 silly ADD node_modules/@vue/reactivity
+762 silly ADD node_modules/magic-string
+763 silly ADD node_modules/@vue/compiler-ssr
+764 silly ADD node_modules/@babel/helper-validator-identifier
+765 silly ADD node_modules/@babel/helper-string-parser
+766 silly ADD node_modules/@babel/types
+767 silly ADD node_modules/estree-walker
+768 silly ADD node_modules/entities
+769 silly ADD node_modules/@babel/parser
+770 silly ADD node_modules/@vue/compiler-core
+771 silly ADD node_modules/@vue/shared
+772 silly ADD node_modules/@vue/server-renderer
+773 silly ADD node_modules/@vue/runtime-dom
+774 silly ADD node_modules/@vue/compiler-sfc
+775 silly ADD node_modules/@vue/compiler-dom
+776 silly ADD node_modules/@types/estree
+777 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+778 silly ADD node_modules/@rollup/rollup-win32-x64-gnu
+779 silly ADD
+780 silly ADD
+781 silly ADD
+782 silly ADD
+783 silly ADD
+784 silly ADD
+785 silly ADD
+786 silly ADD
+787 silly ADD
+788 silly ADD
+789 silly ADD
+790 silly ADD
+791 silly ADD
+792 silly ADD
+793 silly ADD
+794 silly ADD
+795 silly ADD
+796 silly ADD
+797 silly ADD
+798 silly ADD
+799 silly ADD
+800 silly ADD
+801 silly ADD
+802 silly ADD node_modules/source-map-js
+803 silly ADD node_modules/picocolors
+804 silly ADD node_modules/nanoid
+805 silly ADD node_modules/@esbuild/win32-x64
+806 silly ADD
+807 silly ADD
+808 silly ADD
+809 silly ADD
+810 silly ADD
+811 silly ADD
+812 silly ADD
+813 silly ADD
+814 silly ADD
+815 silly ADD
+816 silly ADD
+817 silly ADD
+818 silly ADD
+819 silly ADD
+820 silly ADD
+821 silly ADD
+822 silly ADD
+823 silly ADD
+824 silly ADD
+825 silly ADD
+826 silly ADD
+827 silly ADD
+828 silly ADD node_modules/rollup
+829 silly ADD node_modules/postcss
+830 silly ADD
+831 silly ADD node_modules/esbuild
+832 silly ADD node_modules/requires-port
+833 silly ADD node_modules/querystringify
+834 silly ADD node_modules/websocket-driver
+835 silly ADD node_modules/ms
+836 silly ADD node_modules/url-parse
+837 silly ADD node_modules/inherits
+838 silly ADD node_modules/faye-websocket
+839 silly ADD node_modules/eventsource
+840 silly ADD node_modules/debug
+841 silly ADD node_modules/zrender
+842 silly ADD node_modules/tslib
+843 silly ADD node_modules/sockjs-client
+844 silly ADD node_modules/echarts
+845 silly ADD node_modules/vite
+846 silly ADD node_modules/vue
+847 silly ADD node_modules/@vitejs/plugin-vue
+848 silly ADD node_modules/@stomp/stompjs
+849 timing command:install Completed in 22218ms
+850 notice
+850 notice New major version of npm available! 10.2.3 -> 11.12.1
+850 notice Changelog: <https://github.com/npm/cli/releases/tag/v11.12.1>
+850 notice Run `npm install -g npm@11.12.1` to update!
+850 notice
+851 verbose exit 0
+852 timing npm Completed in 23288ms
+853 info ok

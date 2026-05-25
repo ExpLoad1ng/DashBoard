@@ -1,0 +1,14 @@
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\config\WebSocketConfig.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\controller\DashboardController.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\dto\DeviceMappingBatchRequest.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\model\BuildingProfile.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\dto\DeviceMappingResponse.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\service\RawReadingIngestService.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\controller\IngestController.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\dto\RawReadingIngestResponse.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\dto\BuildingDetailResponse.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\service\CampusEnergyService.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\DashboardBackendApplication.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\dto\RawReadingBatchRequest.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\config\CorsConfig.java
+D:\DashBoard\backend\src\main\java\com\zhongyuan\dashboard\dto\DashboardSnapshotResponse.java

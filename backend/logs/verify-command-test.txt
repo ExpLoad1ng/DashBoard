@@ -1,0 +1,16 @@
+ 驱动器 D 中的卷是 Data
+ 卷的序列号是 9C54-AE9F
+
+ D:\DashBoard\backend\target 的目录
+
+2026/05/21  18:36    <DIR>          .
+2026/05/21  18:34    <DIR>          ..
+2026/05/21  18:36        25,845,647 campus-energy-dashboard-1.0.0.jar
+2026/05/21  18:35            64,313 campus-energy-dashboard-1.0.0.jar.original
+2026/05/15  21:09    <DIR>          classes
+2026/04/22  01:56    <DIR>          generated-sources
+2026/04/22  01:56    <DIR>          maven-archiver
+2026/04/22  01:56    <DIR>          maven-status
+2026/04/22  02:02    <DIR>          test-classes
+               2 个文件     25,909,960 字节
+               7 个目录 150,870,372,352 可用字节

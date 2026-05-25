@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: campus-energy-dashboard
+  datasource:
+    # 默认连接本机 MySQL；也可以通过 MYSQL_JDBC_URL / MYSQL_USER / MYSQL_PASSWORD 覆盖。
+    url: ${MYSQL_JDBC_URL:jdbc:mysql://127.0.0.1:3306/campus_energy?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf8&connectionCollation=utf8mb4_unicode_ci&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true}
+    username: ${MYSQL_USER:root}
+    password: ${MYSQL_PASSWORD:030806}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+dashboard:
+  ingest:
+    api-key: ${INGEST_API_KEY:}
+    # 每轮最多清洗的原始数据量，防止一次处理过多导致接口阻塞。
+    max-raw-rows-per-cycle: 6000
+    # 后端启动时最多追赶的历史原始数据量，确保趋势图启动后尽快补齐。
+    startup-max-raw-rows: 60000

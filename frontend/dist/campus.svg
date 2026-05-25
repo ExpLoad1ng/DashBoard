@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="480" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ground" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d2237"/>
+      <stop offset="100%" stop-color="#122a40"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(111,182,227,0.12)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="640" height="480" fill="url(#ground)"/>
+  <rect x="0" y="0" width="640" height="480" fill="url(#grid)" opacity="0.5"/>
+
+  <g stroke="rgba(146,196,231,0.18)" stroke-width="6" stroke-linecap="round">
+    <path d="M48 92 H164 V246"/>
+    <path d="M164 246 H330 V112"/>
+    <path d="M330 112 H424 V308"/>
+    <path d="M120 392 H356"/>
+    <path d="M244 246 V392"/>
+  </g>
+
+  <g fill="#244c67" stroke="rgba(221,239,255,0.34)" stroke-width="1.5">
+    <rect id="svg_39" x="11.17" y="102.33" width="55" height="49" rx="6"/>
+    <rect id="svg_38" x="83.17" y="156.33" width="69" height="71" rx="8"/>
+    <rect id="svg_24" x="148.67" y="389.33" width="38" height="63" rx="6"/>
+    <rect id="svg_28" x="164.67" y="303.33" width="70" height="66" rx="8"/>
+    <rect id="svg_29" x="201.67" y="254.33" width="45" height="36" rx="6"/>
+    <rect id="svg_30" x="201.67" y="207.33" width="45" height="34" rx="6"/>
+    <rect id="svg_35" x="185.17" y="138.33" width="61" height="38" rx="6"/>
+    <rect id="svg_36" x="262.17" y="102.33" width="59" height="43" rx="6"/>
+    <rect id="svg_31" x="266.67" y="192.33" width="56" height="63" rx="8"/>
+    <rect id="svg_25" x="273.67" y="298.33" width="45" height="25" rx="5"/>
+    <rect id="svg_69" x="350.82" y="241.89" width="49" height="25" rx="5"/>
+    <rect id="svg_37" x="346.17" y="87.33" width="51" height="71" rx="8"/>
+    <rect id="svg_32" x="354.17" y="218.33" width="43" height="17" rx="4"/>
+    <rect id="svg_33" x="353.17" y="196.33" width="43" height="17" rx="4"/>
+    <rect id="svg_34" x="353.17" y="175.33" width="43" height="17" rx="4"/>
+    <rect id="svg_1" x="113.67" y="458.33" width="43" height="17" rx="4"/>
+    <rect id="svg_14" x="181.17" y="458.33" width="43" height="17" rx="4"/>
+    <rect id="svg_15" x="230.17" y="458.33" width="43" height="17" rx="4"/>
+    <rect id="svg_16" x="282.17" y="436.33" width="43" height="17" rx="4"/>
+    <rect id="svg_17" x="282.17" y="414.33" width="43" height="17" rx="4"/>
+    <rect id="svg_18" x="282.17" y="393.33" width="43" height="17" rx="4"/>
+    <rect id="svg_19" x="282.17" y="371.33" width="43" height="17" rx="4"/>
+    <rect id="svg_20" x="282.17" y="351.33" width="43" height="17" rx="4"/>
+    <rect id="svg_21" x="281.17" y="330.33" width="43" height="17" rx="4"/>
+  </g>
+
+  <g fill="rgba(95,183,230,0.16)" stroke="rgba(95,183,230,0.2)">
+    <circle cx="126" cy="148" r="46"/>
+    <circle cx="330" cy="252" r="62"/>
+    <circle cx="416" cy="130" r="40"/>
+  </g>
+</svg>

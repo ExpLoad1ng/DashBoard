@@ -1,0 +1,26 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-05-21T18:42:53.694+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] c.z.d.DashboardBackendApplication        : Starting DashboardBackendApplication v1.0.0 using Java 19.0.2 with PID 2324 (D:\DashBoard\backend\target\campus-energy-dashboard-1.0.0.jar started by xutao in D:\DashBoard\backend)
+2026-05-21T18:42:53.697+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] c.z.d.DashboardBackendApplication        : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T18:42:55.653+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-05-21T18:42:55.660+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [2.0.6] using APR version [1.7.4].
+2026-05-21T18:42:55.672+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.11 19 Sep 2023]
+2026-05-21T18:42:55.687+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-21T18:42:55.688+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-05-21T18:42:55.757+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-21T18:42:55.758+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1949 ms
+2026-05-21T18:42:56.487+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-21T18:42:57.269+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@75cf0de5
+2026-05-21T18:42:57.272+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-21T18:42:59.654+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+2026-05-21T18:42:59.654+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-05-21T18:42:59.659+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@36478bce]]
+2026-05-21T18:42:59.659+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-05-21T18:42:59.697+08:00  INFO 2324 --- [campus-energy-dashboard] [           main] c.z.d.DashboardBackendApplication        : Started DashboardBackendApplication in 6.601 seconds (process running for 7.277)
